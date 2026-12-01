@@ -77,14 +77,14 @@ nav:
       - "Circuito": Proyecto carrito/Circuito.md
       - "Presentacion carrito": Proyecto carrito/Resultado.md
 
-  - "Proyecto de Ingeniería Ana":
-      - "Corte y soldadura": Proyecto de Ingeniería Ana/Solid.md
-      - "Ensamblaje": Proyecto de Ingeniería Ana/Ensamblaje.md
-      - "Laser": Proyecto de Ingeniería Ana/Laser.md
-      - "Proyecto pulpo": Proyecto de Ingeniería Ana/proyectosolid.md
-      - "Proyecto Ballena": Proyecto de Ingeniería Ana/Proyectoballena.md
-      - "Medicion y Uso de maquinas en explanada": Proyecto de Ingeniería Ana/Medicionyexpla.md
-      - "Maquina CNC": Proyecto de Ingeniería Ana/maquinaCNC.md
+  - "ProyectosDeIngenieriaAna":
+      - "Corte y soldadura": ProyectosDeIngenieriaAna/Solid.md
+      - "Ensamblaje": ProyectosDeIngenieriaAna/Ensamblaje.md
+      - "Laser": ProyectosDeIngenieriaAna/Laser.md
+      - "Proyecto pulpo": ProyectosDeIngenieriaAna/proyectosolid.md
+      - "Proyecto Ballena": ProyectosDeIngenieriaAna/Proyectoballena.md
+      - "Medicion y Uso de maquinas en explanada": ProyectosDeIngenieriaAna/Medicionyexpla.md
+      - "Maquina CNC": ProyectosDeIngenieriaAna/maquinaCNC.md
 
 
       

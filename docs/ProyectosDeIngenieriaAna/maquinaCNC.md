@@ -42,6 +42,8 @@ A continuación se detalla la secuencia del proceso mediante las fotografías y 
 ### Figura 1: Importación Vectorial y Cierre de Vectores en VCarve Pro
 Muestra la interfaz de trabajo de VCarve Pro con el vector de la tortuga importado desde un archivo `.DXF`. Se verifica la escala del material (aislante de poliestireno extruido / espuma rígida) y el cierre perfecto de los contornos para permitir las operaciones de cajeado en las secciones del caparazón y extremidades.
 
+![Foto1](../Imagenesana/archivotort.png){loading=lazy}
+
 ![Diseño vectorial de la tortuga en VCarve](../Imagenesana/archivotort.png)
 *Figura 1: Organización de vectores y verificación de aristas cerradas para la tortuga en VCarve.*
 
