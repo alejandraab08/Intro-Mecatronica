@@ -76,6 +76,7 @@ nav:
       - "Codigo": Proyecto carrito/Codigo.md
       - "Circuito": Proyecto carrito/Circuito.md
       - "Presentacion carrito": Proyecto carrito/Resultado.md
+      - "Automatizacion": Proyecto carrito/Automatizacion.md
 
   - "ProyectosDeIngenieriaAna":
       - "Corte y soldadura": ProyectosDeIngenieriaAna/Solid.md
