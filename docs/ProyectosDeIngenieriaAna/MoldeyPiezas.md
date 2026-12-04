@@ -138,3 +138,4 @@ El análisis post-manufactura permitió identificar dos fallas críticas de inge
 * La **cubicación volumétrica con agua** es un método práctico, económico y exacto para calcular las masas de caucho de silicón y resina poliéster, optimizando el uso de insumos químicos.
 * La dosificación precisa del catalizador (al **$2\%$** en resina poliéster y **$2\% - 3\%$** en silicón) es el parámetro crítico que gobierna la transición de fase: porcentajes menores inhiben el curado total, mientras que excesos desencadenan reacciones exotérmicas agresivas con atrapamiento de burbujas.
 * Todo diseño destinado a moldeo debe someterse a una revisión de **Diseño para la Manufactura (DFM)** para eliminar socavados y candados mecánicos antes de fabricar el herramental.
+
