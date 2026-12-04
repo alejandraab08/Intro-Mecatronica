@@ -88,3 +88,5 @@ Un escaneo facial rara vez produce una malla cerrada de forma automática, ya qu
 * **Mejora de puntería en Catapulta 2:** La incorporación de la **rondana inferior** aporta capacidad de giro para mejorar la precisión del apuntamiento.
 * **Limpieza de mallas en escaneo 3D:** Capturar con **Creality Ferret** es solo el inicio; cerrar huecos y validar la geometría en **PrusaSlicer** antes de imprimir en **Prusa MK4** (hasta **8 cm** de alto) es clave para obtener sólidos imprimibles.
 * **Próximos pasos:** Continuar comparando iteraciones y diseños adicionales de catapultas para evaluar repetibilidad, precisión y alcance bajo distintas configuraciones.
+[zipcatapulta](../Imagenesana/Catapulta.zip)
+[zipballezippersonitas](../Imagenesana/Figuras_equipo.zip)
