@@ -42,16 +42,16 @@ La catapulta se modeló en **SolidWorks** como un **ensamble de seis piezas** ex
 * **Ligas de tensión:** Cuatro ligas (y configuraciones de tensión ajustables) acumulan la energía elástica necesaria para impulsar el disparo, superando los 12 m exigidos y alcanzando hasta 30 m.
 * **Refuerzo de madera:** Debido a que la parte frontal de la base presentaba tendencia a deformarse bajo la carga de las ligas, se incorporó un **refuerzo de madera** en el frente para frenar esa deformación y estabilizar la estructura.
 
-![Vista de la catapulta con refuerzo y sistema de tensión](catapulta1.jpg)
+![Vista de la catapulta con refuerzo y sistema de tensión](../Imagenesana/catapulta1.png)
 
-![Perfil lateral de la catapulta ensamblada](Catapultalado.jpg)
+![Perfil lateral de la catapulta ensamblada](../Imagenesana/Catapultalado.png)
 
 ### 2.3. Segunda Versión: Catapulta 2 con Rondana Inferior
 Se desarrolló una segunda versión (**Catapulta 2**) incorporando una **rondana en la parte inferior** para permitir el giro del conjunto y mejorar la **precisión** al orientar el disparo. En las fotografías de esta iteración se aprecia la estructura en PLA rojo, el cucharón, el eje metálico del mecanismo, el soporte/herraje inferior y el apoyo giratorio con rondana diseñado para facilitar la rotación y el ajuste fino de puntería.
 
-![Versión Catapulta 2 con rondana inferior para giro y precisión](catapulta2.jpeg)
+![Versión Catapulta 2 con rondana inferior para giro y precisión](../Imagenesana/catapulta2.jpeg)
 
-![Vista superior/frontal de la Catapulta 2 y su mecanismo](catapulta22.jpeg)
+![Vista superior/frontal de la Catapulta 2 y su mecanismo](../Imagenesana/catapulta22.jpeg)
 
 ---
 
