@@ -98,16 +98,7 @@ Durante las pruebas con el carrito real se detectaron algunos problemas: un auto
 
 ---
 
-## 6. Equipo de Trabajo
-
-* **Roberto Alejandro Cruz Ortiz:** líder técnico; desarrolló el software de visión y control, el firmware del ESP32 y el simulador.
-* **Alejandra Aguirre Beirana:** diseño mecánico y montaje del carrito.
-* **Paola Ana Gómez Jaramillo:** armado de la cancha y las porterías, cámara e iluminación, y pruebas.
-* **Belem Mixcoatl Palestino:** electrónica, soldadura, alimentación y documentación.
-
----
-
-## 7. Conclusiones y Trabajo Futuro
+## 6. Conclusiones
 
 * Medir bien las piezas y los tiempos antes de ajustar el programa evitó muchos errores: la mayoría de las fallas venían de medidas incorrectas, no de errores de lógica.
 * En un carrito rápido, hasta un retraso pequeño entre lo que la cámara ve y lo que el carrito hace (0.13 s) afecta mucho el control, y corregirlo con predicción fue la mejora más importante.
