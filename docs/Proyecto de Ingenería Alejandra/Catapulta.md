@@ -81,6 +81,9 @@ En la página pusimos versiones más ligeras de las figuras para que cargue ráp
 ![Foto2](../imagenes/ca (1).png){loading=lazy}
 ![Foto3](../imagenes/ca (2).png){loading=lazy}
 ![Foto3](../imagenes/ca (3).png){loading=lazy}
+![Foto3](../imagenes/plop.jpg){loading=lazy}
+![Foto3](../imagenes/monigotes.png){loading=lazy}
+
 ---
 
 ## 6. Conclusion
