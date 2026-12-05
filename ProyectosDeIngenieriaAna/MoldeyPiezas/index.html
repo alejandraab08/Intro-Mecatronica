@@ -1,0 +1,2175 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Curso de Introducción a la Mecatrónica — IBERO Puebla">
+      
+      
+      
+      
+        <link rel="prev" href="../maquinaCNC/">
+      
+      
+        <link rel="next" href="../Proyectocatapulta/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>MoldeyPiezas - Introducción a la Mecatrónica</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#molding-and-casting-moldeo-en-silicon-y-vaciado-en-resina" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Introducción a la Mecatrónica" class="md-header__button md-logo" aria-label="Introducción a la Mecatrónica" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introducción a la Mecatrónica
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              MoldeyPiezas
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Introducción a la Mecatrónica" class="md-nav__button md-logo" aria-label="Introducción a la Mecatrónica" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introducción a la Mecatrónica
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../SobreMi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre Mí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prácticas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Prácticas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto de Ingeniería Alejandra
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto de Ingeniería Alejandra
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/Soldaduras/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soldaduras
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/CuboSolidWorks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ensamblaje Solid Works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/SolidWorksDise%C3%B1o/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelado Solid Works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/CorteLaser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corte Láser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/ProyectoBallena/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Ballena
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/ClaseMaquinas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clase Maquinas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/ProyectoImpresi%C3%B3n3D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Impresion 3D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/MaquinaCNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Máquina CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/Moldes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moldes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/Catapulta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Carrito
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto Carrito
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Propuesta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prototipo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Chasis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chasis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Codigo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Codigo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Circuito/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Resultado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentacion carrito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Automatizacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automatizacion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ProyectosDeIngenieriaAna
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ProyectosDeIngenieriaAna
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Solid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corte y soldadura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Ensamblaje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ensamblaje
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Laser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Laser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../proyectosolid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto pulpo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Proyectoballena/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Ballena
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Medicionyexpla/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Medicion y Uso de maquinas en explanada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maquinaCNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maquina CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MoldeyPiezas
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MoldeyPiezas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-fundamentos-teoricos-moldeo-vs-vaciado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Fundamentos Teóricos: Moldeo vs. Vaciado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-comparativa-de-referencia-maquinado-en-cera-vs-impresion-3d-en-resina-msla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Comparativa de Referencia: Maquinado en Cera vs. Impresión 3D en Resina (MSLA)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-parte-i-optimizacion-digital-diseno-cad-y-manufactura-aditiva" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Parte I: Optimización Digital, Diseño CAD y Manufactura Aditiva
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Parte I: Optimización Digital, Diseño CAD y Manufactura Aditiva">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-reduccion-de-malla-y-diseno-del-contramolde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Reducción de Malla y Diseño del Contramolde
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-impresion-3d-en-resina-elegoo-saturn-y-post-procesado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Impresión 3D en Resina (Elegoo Saturn) y Post-Procesado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-parte-ii-cubicacion-volumetrica-y-fabricacion-del-molde-de-silicon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Parte II: Cubicación Volumétrica y Fabricación del Molde de Silicón
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Parte II: Cubicación Volumétrica y Fabricación del Molde de Silicón">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-cubicacion-mediante-desplazamiento-de-agua" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Cubicación mediante Desplazamiento de Agua
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-formulacion-y-vulcanizacion-del-caucho-de-silicon-rtv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Formulación y Vulcanización del Caucho de Silicón (RTV)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-parte-iii-vaciado-de-resina-poliester-y-analisis-de-curado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Parte III: Vaciado de Resina Poliéster y Análisis de Curado
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Parte III: Vaciado de Resina Poliéster y Análisis de Curado">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-control-de-catalizador-y-reaccion-exotermica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. Control de Catalizador y Reacción Exotérmica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-prototipos-finales-obtenidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. Prototipos Finales Obtenidos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-evidencia-complementaria-de-taller-fundicion-de-estano-en-arena-verde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Evidencia Complementaria de Taller: Fundición de Estaño en Arena Verde
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-analisis-de-fallas-criticas-y-lecciones-de-diseno-dfm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Análisis de Fallas Críticas y Lecciones de Diseño (DFM)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-conclusiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Conclusiones
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Proyectocatapulta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reflexiones
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reflexiones
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Reflexiones/VisionMecatronica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vision Mecatronica Alejandra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-fundamentos-teoricos-moldeo-vs-vaciado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Fundamentos Teóricos: Moldeo vs. Vaciado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-comparativa-de-referencia-maquinado-en-cera-vs-impresion-3d-en-resina-msla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Comparativa de Referencia: Maquinado en Cera vs. Impresión 3D en Resina (MSLA)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-parte-i-optimizacion-digital-diseno-cad-y-manufactura-aditiva" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Parte I: Optimización Digital, Diseño CAD y Manufactura Aditiva
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Parte I: Optimización Digital, Diseño CAD y Manufactura Aditiva">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-reduccion-de-malla-y-diseno-del-contramolde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1. Reducción de Malla y Diseño del Contramolde
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-impresion-3d-en-resina-elegoo-saturn-y-post-procesado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2. Impresión 3D en Resina (Elegoo Saturn) y Post-Procesado
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-parte-ii-cubicacion-volumetrica-y-fabricacion-del-molde-de-silicon" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Parte II: Cubicación Volumétrica y Fabricación del Molde de Silicón
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Parte II: Cubicación Volumétrica y Fabricación del Molde de Silicón">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-cubicacion-mediante-desplazamiento-de-agua" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1. Cubicación mediante Desplazamiento de Agua
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42-formulacion-y-vulcanizacion-del-caucho-de-silicon-rtv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2. Formulación y Vulcanización del Caucho de Silicón (RTV)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-parte-iii-vaciado-de-resina-poliester-y-analisis-de-curado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Parte III: Vaciado de Resina Poliéster y Análisis de Curado
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Parte III: Vaciado de Resina Poliéster y Análisis de Curado">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-control-de-catalizador-y-reaccion-exotermica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1. Control de Catalizador y Reacción Exotérmica
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-prototipos-finales-obtenidos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2. Prototipos Finales Obtenidos
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-evidencia-complementaria-de-taller-fundicion-de-estano-en-arena-verde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Evidencia Complementaria de Taller: Fundición de Estaño en Arena Verde
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-analisis-de-fallas-criticas-y-lecciones-de-diseno-dfm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Análisis de Fallas Críticas y Lecciones de Diseño (DFM)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-conclusiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Conclusiones
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="molding-and-casting-moldeo-en-silicon-y-vaciado-en-resina">Molding and Casting: Moldeo en Silicón y Vaciado en Resina</h1>
+<p><strong>Institución:</strong> Universidad Iberoamericana Puebla (IBERO Puebla)<br />
+<strong>Asignatura:</strong> Proyecto de Ingeniería I<br />
+<strong>Carrera:</strong> Ingeniería Mecatrónica<br />
+<strong>Profesor:</strong> Mtro. Oliver Ochoa<br />
+<strong>Integrantes:</strong> Ana Paola Gómez Jaramillo y Carlos Mario<br />
+<strong>Práctica:</strong> Manufactura Aditiva (MSLA), Moldeo en Silicón RTV y Vaciado de Resina Poliéster  </p>
+<hr />
+<h2 id="resumen-ejecutivo">Resumen Ejecutivo</h2>
+<p>El presente reporte documenta el proceso integral de manufactura indirecta para la reproducción de una geometría orgánica tridimensional ("Pato Alien"). El flujo de ingeniería abarcó desde la optimización topológica de mallas poligonales en <strong>Blender</strong> y el modelado paramétrico de contramoldes bipartitos en <strong>SolidWorks</strong>, hasta la fabricación aditiva mediante estereolitografía enmascarada (MSLA) en una impresora <strong>Elegoo Saturn</strong> utilizando resina <em>Anycubic ABS-Like Pro 2</em>. Posteriormente, se fabricó un molde flexible bipartito de caucho de silicón vulcanizado a temperatura ambiente (RTV) dosificado mediante cubicación volumétrica, finalizando con el vaciado de dos prototipos funcionales en resina poliéster (uno cristalino y otro pigmentado en azul translúcido), además de la observación comparativa de fundición de estaño en arena verde.</p>
+<hr />
+<h2 id="1-fundamentos-teoricos-moldeo-vs-vaciado">1. Fundamentos Teóricos: Moldeo vs. Vaciado</h2>
+<p>Aunque en la industria manufacturera suelen emplearse de forma complementaria, el moldeo (<em>Molding</em>) y el vaciado (<em>Casting</em>) responden a principios físicos y operacionales distintos:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Criterio Técnico</th>
+<th style="text-align: left;">Moldeo (<em>Molding</em>)</th>
+<th style="text-align: left;">Vaciado (<em>Casting</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Definición del Proceso</strong></td>
+<td style="text-align: left;">Un material líquido, viscoso o maleable es introducido en una cavidad para adoptar su geometría mediante enfriamiento o reticulación química.</td>
+<td style="text-align: left;">Un material en estado líquido (metal fundido, resina termoestable o elastómero) se vierte por gravedad o presión en un molde previamente conformado.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Naturaleza del Molde</strong></td>
+<td style="text-align: left;">Generalmente rígido o semirrígido (acero, aluminio, resinas fotocuradas o cera maquinada).</td>
+<td style="text-align: left;">Puede ser permanente (metal, silicón RTV) o desechable (arena sílica/verde, yeso, cerámica).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Aplicación en Práctica</strong></td>
+<td style="text-align: left;">Conformado del caucho de silicón líquido sobre el contramolde maestro impreso en 3D.</td>
+<td style="text-align: left;">Vertido de resina poliéster catalizada dentro del molde flexible de silicón y colado de estaño fundido en arena verde.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-comparativa-de-referencia-maquinado-en-cera-vs-impresion-3d-en-resina-msla">2. Comparativa de Referencia: Maquinado en Cera vs. Impresión 3D en Resina (MSLA)</h2>
+<p>En el contexto de la práctica y la referencia del curso, para obtener un contramolde se contrasta la ruta de impresión 3D en resina utilizada en este trabajo frente a la alternativa de maquinado en cera.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Parámetro</th>
+<th style="text-align: left;">Maquinado en Cera (Referencia)</th>
+<th style="text-align: left;">Impresión 3D MSLA (Proceso Realizado)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Equipo Utilizado</strong></td>
+<td style="text-align: left;">Fresadora / Router CNC para cera de maquinado.</td>
+<td style="text-align: left;">Impresora 3D <strong>Elegoo Saturn</strong> + Estación de lavado y curado UV.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Software CAM / Slicer</strong></td>
+<td style="text-align: left;">Software CAM (ej. VCarve 3D para trayectorias).</td>
+<td style="text-align: left;">Software laminador (Chitubox / Lychee Slicer).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tiempo de Referencia</strong></td>
+<td style="text-align: left;">~1 hora 54 minutos.</td>
+<td style="text-align: left;">~1 hora 43 minutos de impresión (más lavado con IPA y curado UV).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ventajas Técnicas</strong></td>
+<td style="text-align: left;">Material reutilizable (la viruta puede fundirse nuevamente) y no requiere desmoldante para el silicón.</td>
+<td style="text-align: left;">Alta resolución en geometrías orgánicas complejas, socavados suaves y excelente acabado superficial.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Limitaciones</strong></td>
+<td style="text-align: left;">Restricción geométrica por el diámetro de la herramienta de corte.</td>
+<td style="text-align: left;">Volumen de construcción limitado y necesidad de post-procesado químico con alcohol isopropílico (IPA).</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="3-parte-i-optimizacion-digital-diseno-cad-y-manufactura-aditiva">3. Parte I: Optimización Digital, Diseño CAD y Manufactura Aditiva</h2>
+<h3 id="31-reduccion-de-malla-y-diseno-del-contramolde">3.1. Reducción de Malla y Diseño del Contramolde</h3>
+<ol>
+<li><strong>Decimación Poligonal en Blender:</strong> El archivo digital original del "Pato Alien" contaba con una malla excesivamente densa que saturaba la capacidad de cómputo al intentar convertirlo a un sólido paramétrico. Se importó el modelo en <strong>Blender</strong> y se aplicó la reducción de triángulos (<em>Decimate</em>), logrando disminuir significativamente el peso computacional sin comprometer los rasgos anatómicos de la figura, exportando el resultado en formato <code>.stl</code>.</li>
+<li><strong>Modelado en SolidWorks:</strong> El archivo <code>.stl</code> se importó en <strong>SolidWorks</strong> convirtiendo la malla superficial en un cuerpo sólido editable. A partir de esta geometría se diseñó el contramolde bipartito: dos cajas perimetrales abiertas con medio pato centrado en el fondo de cada una. En los bordes superiores de las paredes se integraron <strong>registros hemisféricos</strong> (llaves mecánicas de alineación) destinados a asegurar el ensamblaje exacto de las dos mitades del futuro molde de silicón.</li>
+</ol>
+<h3 id="32-impresion-3d-en-resina-elegoo-saturn-y-post-procesado">3.2. Impresión 3D en Resina (Elegoo Saturn) y Post-Procesado</h3>
+<p>Para la fabricación física del contramolde se empleó la impresora de fotopolimerización <strong>Elegoo Saturn</strong> cargada con resina <strong>Anycubic ABS-Like Resin Pro 2 (Gray)</strong>, elegida por su estabilidad dimensional y resistencia mecánica frente a esfuerzos de desmolde.</p>
+<p><img alt="Resina utilizada para la impresión 3D" src="../../Imagenesana/absresin.jpeg" /></p>
+<ul>
+<li><strong>Orientación Estratégica a 45°:</strong> En el software laminador, las piezas del contramolde se inclinaron a <strong>45° respecto a la plataforma de impresión</strong>. Esta orientación minimiza el área transversal impresa en cada capa, reduciendo drásticamente las fuerzas de succión contra la película FEP del tanque y previniendo el alabeo en las paredes de la caja.</li>
+<li><strong>Parámetros de Laminado de Referencia (MSLA):</strong></li>
+<li><strong>Altura de capa:</strong> <span class="arithmatex">\(0.05\text{ mm}\)</span> (alta definición superficial).</li>
+<li><strong>Tiempo de exposición normal:</strong> <span class="arithmatex">\(2\text{ s}\)</span> por capa.</li>
+<li><strong>Capas base:</strong> <span class="arithmatex">\(6\text{ capas}\)</span> a <span class="arithmatex">\(23\text{ s}\)</span> de exposición para máxima adherencia a la cama.</li>
+<li><strong>Lavado y Curado UV:</strong> Al concluir la impresión, las piezas se retiraron de la plataforma con espátula y se sumergieron en <strong>alcohol isopropílico (IPA)</strong> para disolver toda la resina líquida no polimerizada. Posteriormente, se sometieron a un ciclo de post-curado en cámara de luz ultravioleta durante <strong>10 minutos</strong> (el protocolo estándar del laboratorio contempla entre 10 y 20 minutos según el espesor) para alcanzar la reticulación total y evitar que componentes residuales de la resina inhibieran la vulcanización del silicón.</li>
+</ul>
+<p><img alt="Contramolde impreso en resina gris" src="../../Imagenesana/contramolde.jpeg" /></p>
+<hr />
+<h2 id="4-parte-ii-cubicacion-volumetrica-y-fabricacion-del-molde-de-silicon">4. Parte II: Cubicación Volumétrica y Fabricación del Molde de Silicón</h2>
+<h3 id="41-cubicacion-mediante-desplazamiento-de-agua">4.1. Cubicación mediante Desplazamiento de Agua</h3>
+<p>Antes de preparar los polímeros, se realizó la cubicación exacta de la cavidad del contramolde llenándola con agua y midiendo el líquido desplazado en un vaso graduado. Este procedimiento permitió determinar el volumen real requerido para cubrir por completo la figura y garantizar un espesor de pared estructural en el molde, evitando desperdicios de material.</p>
+<h3 id="42-formulacion-y-vulcanizacion-del-caucho-de-silicon-rtv">4.2. Formulación y Vulcanización del Caucho de Silicón (RTV)</h3>
+<p>Se utilizó caucho de silicón para moldes marca <strong>Xper</strong> (<em>Especialidades Químicas para el Poliéster, S.A. de C.V.</em>), formulado mediante pesado en báscula digital de precisión:</p>
+<ul>
+<li><strong>Preparación del Contramolde:</strong> Se aplicó una película delgada de agente desmoldante (vaselina) en toda la superficie interna del contramolde de resina gris para prevenir la adhesión química o mecánica durante la extracción.</li>
+<li><strong>Proporciones Estequiométricas:</strong> De acuerdo con la ficha técnica del fabricante (y tomando como referencia una mezcla estándar de <span class="arithmatex">\(250\text{ g}\)</span> utilizada en el taller para caucho P48/Xper), la formulación sigue la relación:</li>
+<li><strong>Caucho de silicón base:</strong> <span class="arithmatex">\(70\% - 95\%\)</span> en peso.</li>
+<li><strong>Diluyente de silicón (opcional):</strong> Hasta <span class="arithmatex">\(5\%\)</span> (o hasta <span class="arithmatex">\(28\%\)</span> en cauchos de alta viscosidad como el P48) para disminuir la viscosidad y facilitar la copia de microdetalles.</li>
+<li><strong>Catalizador TP:</strong> Dosificado estrictamente entre el <strong><span class="arithmatex">\(2\%\)</span> y el <span class="arithmatex">\(3\%\)</span></strong> respecto al peso total de la mezcla.</li>
+</ul>
+<p><img alt="Especificaciones e instrucciones del caucho de silicón" src="../../Imagenesana/silicon.jpeg" /></p>
+<ul>
+<li><strong>Mezclado, Vertido y Desmolde:</strong> Se integró el catalizador con movimientos envolventes lentos para minimizar la oclusión de aire. El vertido se ejecutó en un hilo fino y continuo desde una esquina del contramolde, dejando que el elastómero fluyera por gravedad cubriendo el modelo de abajo hacia arriba. Tras el tiempo de vulcanización a temperatura ambiente, se desmoldaron las dos mitades flexibles con sus respectivos registros de alineación.</li>
+</ul>
+<p><img alt="Molde de silicón obtenido tras el desmolde" src="../../Imagenesana/molde.jpeg" /></p>
+<hr />
+<h2 id="5-parte-iii-vaciado-de-resina-poliester-y-analisis-de-curado">5. Parte III: Vaciado de Resina Poliéster y Análisis de Curado</h2>
+<p>Con el molde bipartito de silicón terminado, se ensamblaron ambas caras haciendo coincidir las llaves hemisféricas y se aseguraron perimetralmente con ligas elásticas de alta tensión para sellar la línea de partición y evitar fugas por presión hidrostática. Nuevamente se cubicó el volumen interno hueco con agua (secando perfectamente el interior con aire antes del vaciado).</p>
+<h3 id="51-control-de-catalizador-y-reaccion-exotermica">5.1. Control de Catalizador y Reacción Exotérmica</h3>
+<p>Se fabricaron dos versiones del prototipo utilizando <strong>resina poliéster cristal</strong> activada con peróxido orgánico (catalizador para poliéster / MEKP):
+1. <strong>Ajuste de Dosificación del Catalizador:</strong> En prácticas de vaciado de resina poliéster, una dosificación insuficiente (por ejemplo, al <span class="arithmatex">\(1\%\)</span>) provoca que la polimerización quede incompleta, dejando la pieza viscosa o pegajosa. En nuestra primera mezcla, al notar que la resina tardaba en alcanzar la fase de gelificado rígido, se realizó una corrección agregando una ligera cantidad adicional de catalizador (llevándolo al rango efectivo del <strong><span class="arithmatex">\(2\%\)</span></strong>), logrando un curado completo al <span class="arithmatex">\(100\%\)</span>.
+2. <strong>Termodinámica del Curado:</strong> La reticulación de la resina poliéster es una reacción <strong>fuertemente exotérmica</strong>. Al activarse el peróxido, la temperatura interna del molde se elevó considerablemente, disminuyendo momentáneamente la viscosidad de la resina y provocando la formación y ascenso de microburbujas de gas antes de solidificar por completo.</p>
+<p><img alt="Catalizador utilizado para la resina poliéster" src="../../Imagenesana/catalizadore.jpeg" /></p>
+<p><img alt="Proceso de vaciado y sujeción del molde con ligas" src="../../Imagenesana/resinamolde.jpeg" /></p>
+<h3 id="52-prototipos-finales-obtenidos">5.2. Prototipos Finales Obtenidos</h3>
+<ul>
+<li><strong>Prototipo 1 (Resina Poliéster Cristalina):</strong> Pieza totalmente transparente que permite inspeccionar el interior del sólido, evidenciando la distribución interna y el atrapamiento residual de microburbujas generadas durante el pico exotérmico.</li>
+<li><strong>Prototipo 2 (Resina Poliéster Pigmentada):</strong> Pieza formulada con pigmento líquido azul translúcido integrado antes de catalizar. Presenta un acabado superficial brillante, coloración homogénea y una fiel reproducción de las alas y el pico del modelo CAD.</li>
+</ul>
+<p><img alt="Resultado final del pato en resina pigmentada azul" src="../../Imagenesana/patalaz.jpeg" /></p>
+<p><img alt="Resultado final del pato en resina transparente" src="../../Imagenesana/patalcler.jpeg" /></p>
+<hr />
+<h2 id="6-evidencia-complementaria-de-taller-fundicion-de-estano-en-arena-verde">6. Evidencia Complementaria de Taller: Fundición de Estaño en Arena Verde</h2>
+<p>De manera paralela en el laboratorio de manufactura, se observó el proceso de fundición de metales de bajo punto de fusión mediante el vaciado de <strong>estaño fundido</strong> en moldes desechables de <strong>arena verde</strong> (arena sílica aglutinada con bentonita y humedad controlada):
+1. <strong>Compactación:</strong> Apisonado manual de la arena verde alrededor del modelo dentro de cajas de moldeo bipartitas, tallando canales de alimentación (bebederos) y respiraderos.
+2. <strong>Fusión y Colado:</strong> Calentamiento del estaño en crisol dentro del horno de fundición y vertido controlado en la cavidad de arena.
+3. <strong>Protocolo de Seguridad Industrial:</strong> A diferencia del trabajo con polímeros (donde se requiere bata, guantes de nitrilo y mascarilla para vapores orgánicos), la fundición exige equipo aluminizado/térmico: guantes de carnaza, mandil de seguridad, calzado cerrado y careta facial completa, manipulando el crisol exclusivamente mediante pinzas metálicas de sujeción.</p>
+<p><img alt="Equipo de protección personal en el laboratorio" src="../../Imagenesana/Materialcuidado.jpeg" /></p>
+<p><img alt="Proceso complementario de fundición y moldeo en arena" src="../../Imagenesana/arenaymetal.jpeg" /></p>
+<hr />
+<h2 id="7-analisis-de-fallas-criticas-y-lecciones-de-diseno-dfm">7. Análisis de Fallas Críticas y Lecciones de Diseño (DFM)</h2>
+<p>El análisis post-manufactura permitió identificar dos fallas críticas de ingeniería que condicionaron el desmolde y el acabado interno de las piezas:</p>
+<ol>
+<li><strong>Formación de "Candados Mecánicos" en las Antenas (Error Geométrico):</strong></li>
+<li><strong>Causa Raíz:</strong> El modelo del "Pato Alien" poseía dos antenas superiores extremadamente delgadas rematadas con esferas en sus extremos. Al no contar con ángulos de salida positivos y quedar inmersas dentro de la masa de silicón, estas geometrías funcionaron como <strong>candados mecánicos</strong> (socavados severos).</li>
+<li><strong>Consecuencia:</strong> Al intentar separar el contramolde de resina rígida y posteriormente al extraer los patos de poliéster solidificado, el silicón quedó anclado en el cuello de las antenas, provocando el desgarre localizado del elastómero y la fractura de las antenas en las réplicas finales.</li>
+<li>
+<p><strong>Solución de Ingeniería:</strong> Rediseñar el plano de partición del molde para que cruce exactamente por el eje longitudinal de las antenas, o bien incrementar el diámetro de sus bases incorporando un ángulo de desmoldeo mínimo de <span class="arithmatex">\(2^\circ\)</span> a <span class="arithmatex">\(3^\circ\)</span>.</p>
+</li>
+<li>
+<p><strong>Oclusión de Burbujas y Gestión Térmica:</strong></p>
+</li>
+<li><strong>Causa Raíz:</strong> El ajuste manual de catalizador aceleró la cinética de reacción, incrementando el pico exotérmico y provocando micro-ebullición del estireno monómero antes de que las burbujas lograran escapar por el bebedero.</li>
+<li><strong>Solución de Ingeniería:</strong> Dosificar el catalizador exactamente al <span class="arithmatex">\(2\%\)</span> utilizando una báscula analítica (<span class="arithmatex">\(0.01\text{ g}\)</span>), desgasificar la mezcla en cámara de vacío previo al vaciado y diseñar respiraderos (<em>vents</em>) en los puntos más altos de la cavidad (cabeza y cola del pato) para evacuar el aire desplazado.</li>
+</ol>
+<hr />
+<h2 id="8-conclusiones">8. Conclusiones</h2>
+<ul>
+<li>La combinación de <strong>Blender</strong> (decimación de mallas) y <strong>SolidWorks</strong> (modelado paramétrico de cajas y registros) constituye un flujo robusto para preparar modelos orgánicos complejos hacia manufactura aditiva.</li>
+<li>La impresión 3D MSLA en <strong>Elegoo Saturn</strong> con inclinación a <strong>45°</strong> y curado UV de <strong>10 minutos</strong> proporciona modelos maestros dimensionalmente estables y con excelente resolución superficial.</li>
+<li>La <strong>cubicación volumétrica con agua</strong> es un método práctico, económico y exacto para calcular las masas de caucho de silicón y resina poliéster, optimizando el uso de insumos químicos.</li>
+<li>La dosificación precisa del catalizador (al <strong><span class="arithmatex">\(2\%\)</span></strong> en resina poliéster y <strong><span class="arithmatex">\(2\% - 3\%\)</span></strong> en silicón) es el parámetro crítico que gobierna la transición de fase: porcentajes menores inhiben el curado total, mientras que excesos desencadenan reacciones exotérmicas agresivas con atrapamiento de burbujas.</li>
+<li>Todo diseño destinado a moldeo debe someterse a una revisión de <strong>Diseño para la Manufactura (DFM)</strong> para eliminar socavados y candados mecánicos antes de fabricar el herramental.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "content.tooltips", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

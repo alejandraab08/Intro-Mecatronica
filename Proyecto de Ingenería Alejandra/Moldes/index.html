@@ -1,0 +1,2110 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Curso de Introducción a la Mecatrónica — IBERO Puebla">
+      
+      
+      
+      
+        <link rel="prev" href="../MaquinaCNC/">
+      
+      
+        <link rel="next" href="../Catapulta/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Moldes - Introducción a la Mecatrónica</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#practica-fabricacion-de-moldes" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Introducción a la Mecatrónica" class="md-header__button md-logo" aria-label="Introducción a la Mecatrónica" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introducción a la Mecatrónica
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Moldes
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Introducción a la Mecatrónica" class="md-nav__button md-logo" aria-label="Introducción a la Mecatrónica" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introducción a la Mecatrónica
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../SobreMi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre Mí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prácticas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Prácticas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto de Ingeniería Alejandra
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto de Ingeniería Alejandra
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Soldaduras/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soldaduras
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CuboSolidWorks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ensamblaje Solid Works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../SolidWorksDise%C3%B1o/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelado Solid Works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../CorteLaser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corte Láser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ProyectoBallena/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Ballena
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ClaseMaquinas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clase Maquinas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ProyectoImpresi%C3%B3n3D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Impresion 3D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MaquinaCNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Máquina CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moldes
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moldes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-del-proyecto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen del Proyecto
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-preparacion-del-molde-de-silicon-forma-candados-y-encaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Preparación del Molde de Silicón: Forma, Candados y Encaje
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-mezcla-y-vaciado-del-caucho-de-silicona" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Mezcla y Vaciado del Caucho de Silicona
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Mezcla y Vaciado del Caucho de Silicona">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tabla-de-formulacion-de-la-mezcla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tabla de Formulación de la Mezcla
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-como-sacamos-la-figura-en-yeso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Cómo Sacamos la Figura en Yeso
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fotos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fotos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-que-es-un-molde-de-arena-verde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. ¿Qué es un Molde de Arena Verde?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. ¿Qué es un Molde de Arena Verde?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#caminos-por-donde-entra-el-metal-sistema-de-llenado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Caminos por donde entra el metal (Sistema de Llenado)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-paso-a-paso-para-moldear-y-vaciar-el-metal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Paso a Paso para Moldear y Vaciar el Metal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fotos_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fotos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-comparacion-entre-ambos-moldes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Comparación entre Ambos Moldes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-conclusiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Conclusiones
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Catapulta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Carrito
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto Carrito
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Propuesta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prototipo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Chasis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chasis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Codigo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Codigo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Circuito/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Resultado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentacion carrito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Automatizacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automatizacion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ProyectosDeIngenieriaAna
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ProyectosDeIngenieriaAna
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/Solid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corte y soldadura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/Ensamblaje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ensamblaje
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/Laser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Laser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/proyectosolid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto pulpo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/Proyectoballena/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Ballena
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/Medicionyexpla/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Medicion y Uso de maquinas en explanada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/maquinaCNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maquina CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/MoldeyPiezas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MoldeyPiezas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ProyectosDeIngenieriaAna/Proyectocatapulta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reflexiones
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reflexiones
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Reflexiones/VisionMecatronica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vision Mecatronica Alejandra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-del-proyecto" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen del Proyecto
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-preparacion-del-molde-de-silicon-forma-candados-y-encaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Preparación del Molde de Silicón: Forma, Candados y Encaje
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-mezcla-y-vaciado-del-caucho-de-silicona" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Mezcla y Vaciado del Caucho de Silicona
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Mezcla y Vaciado del Caucho de Silicona">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#tabla-de-formulacion-de-la-mezcla" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tabla de Formulación de la Mezcla
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-como-sacamos-la-figura-en-yeso" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Cómo Sacamos la Figura en Yeso
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fotos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fotos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-que-es-un-molde-de-arena-verde" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. ¿Qué es un Molde de Arena Verde?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. ¿Qué es un Molde de Arena Verde?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#caminos-por-donde-entra-el-metal-sistema-de-llenado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Caminos por donde entra el metal (Sistema de Llenado)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-paso-a-paso-para-moldear-y-vaciar-el-metal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Paso a Paso para Moldear y Vaciar el Metal
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fotos_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fotos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-comparacion-entre-ambos-moldes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Comparación entre Ambos Moldes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-conclusiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Conclusiones
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="practica-fabricacion-de-moldes">Práctica: Fabricación de Moldes</h1>
+<p><strong>Materia:</strong> Proyecto de Ingeniería I <br />
+<strong>Institución:</strong> Universidad Iberoamericana Puebla</p>
+<hr />
+<h2 id="resumen-del-proyecto">Resumen del Proyecto</h2>
+<p>En esta práctica aprendimos a hacer copias de piezas en 3D usando dos métodos distintos según el material que queríamos vaciar:</p>
+<ol>
+<li><strong>Molde flexible de silicón (con base rígida de resina):</strong> Lo usamos para sacar figuras de <strong>yeso</strong>, tomando como modelo un <strong>pato de Halloween</strong>. Aquí el reto principal fue dividir el molde en dos partes para que la figura pudiera salir sin atorarse ni romperse, y lograr que ambas mitades cerraran exactamente en su lugar.</li>
+<li><strong>Molde de arena verde:</strong> Lo usamos para vaciar <strong>metal fundido</strong>. A diferencia del silicón (que es flexible y se puede reutilizar muchas veces, pero no aguanta temperaturas altísimas), este molde se hace con una mezcla de arena húmeda que resiste el calor del metal, aunque se tiene que romper para sacar la pieza.</li>
+</ol>
+<hr />
+<h2 id="1-preparacion-del-molde-de-silicon-forma-candados-y-encaje">1. Preparación del Molde de Silicón: Forma, Candados y Encaje</h2>
+<p>Antes de preparar el silicón, hay que revisar bien la forma de la figura original para asegurarnos de que la copia va a poder salir sin problemas:</p>
+<ul>
+<li><strong>Revisar si la pieza se atora (candados):</strong> Analizamos las partes salidas o hundidas del pato de Halloween que impedirían sacarlo de un molde duro. Aunque el silicón se estira y ayuda bastante, igual tuvimos que dividir el molde en <strong>2 mitades</strong> para que la figura saliera fácil.</li>
+<li><strong>Hacer el molde base en resina (contramolde):</strong> En <strong>SolidWorks</strong>, cortamos el modelo 3D del pato a la mitad y le dibujamos una caja alrededor. Esa pieza la imprimimos en resina y nos sirvió como "recipiente" o soporte duro para darle forma y sostener al silicón.</li>
+<li><strong>Guías para que no se mueva (registros de alineación):</strong> Le agregamos unas bolitas a la mitad (medias esferas) que embonan una dentro de otra en los bordes del molde. Así, cuando juntamos las dos partes de silicón, encajan exacto y la figura no sale chueca ni movida.</li>
+</ul>
+<hr />
+<h2 id="2-mezcla-y-vaciado-del-caucho-de-silicona">2. Mezcla y Vaciado del Caucho de Silicona</h2>
+<p>Para que el silicón quede lo bastante líquido para copiar cada detalle, pero firme y elástico al secar, hay que respetar bien las medidas de la mezcla:</p>
+<h3 id="tabla-de-formulacion-de-la-mezcla">Tabla de Formulación de la Mezcla</h3>
+<table>
+<thead>
+<tr>
+<th>Componente</th>
+<th>Proporción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Caucho de Silicona</strong></td>
+<td>80%</td>
+</tr>
+<tr>
+<td><strong>Diluyente</strong></td>
+<td>20%</td>
+</tr>
+<tr>
+<td><strong>Catalizador Rápido</strong></td>
+<td>2%</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>⚠️ Punto Importante: Secado rápido</strong><br />
+En cuanto se agrega ese 2% de catalizador rápido, empieza la cuenta regresiva porque el silicón endurece en muy poco tiempo. Hay que revolver muy bien y rápido, y vaciarlo de inmediato en el molde de resina antes de que se empiece a hacer espeso o se cuaje dentro del vaso.</p>
+</blockquote>
+<hr />
+<h2 id="3-como-sacamos-la-figura-en-yeso">3. Cómo Sacamos la Figura en Yeso</h2>
+<ol>
+<li><strong>Juntar las dos mitades:</strong> Unimos las dos partes de silicón usando las medias esferas como guía para que quedaran bien alineadas.</li>
+<li><strong>Asegurar el molde:</strong> Amarramos el molde por fuera con ligas elásticas para mantenerlo bien cerrado y evitar que el yeso líquido se saliera por las uniones.</li>
+<li><strong>Vaciar el yeso:</strong> Preparamos el yeso ni muy aguado ni muy espeso, lo vaciamos por el hueco de entrada y dimos golpecitos suaves al molde para que subieran y salieran las burbujas de aire.</li>
+<li><strong>Sacar la pieza:</strong> Una vez que el yeso secó y endureció, quitamos las ligas, abrimos el molde de silicón con cuidado y sacamos el pato de Halloween con todos sus detalles bien marcados.</li>
+</ol>
+<h2 id="fotos">Fotos</h2>
+<p><img alt="Foto3" loading="lazy" src="../../imagenes/silicon%20%281%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/silicon%20%282%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/silicon%20%283%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/silicon%20%284%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/silicon%20%285%29.jpeg" /></p>
+<hr />
+<h2 id="4-que-es-un-molde-de-arena-verde">4. ¿Qué es un Molde de Arena Verde?</h2>
+<p>La "arena verde" no se llama así por su color, sino porque se usa <strong>húmeda</strong> (fresca), sin hornearla ni secarla. Con esta arena compactada se forma un hueco con la forma de la pieza dentro de una caja, y ahí se vacía el metal derretido. Cuando el metal se enfría y se endurece, se rompe la arena para sacar la pieza; por eso el molde es de <strong>un solo uso</strong>, aunque la arena y la figura original (el modelo) sí se vuelven a usar.</p>
+<p>Antes de empezar a armar el molde, hay que tomar en cuenta cuatro cosas:</p>
+<ul>
+<li><strong>El modelo:</strong> Es la figura original que queremos copiar (puede estar impresa en 3D, hecha de madera o ser una pieza ya hecha). Se fabrica un poquito más grande que el tamaño final porque el metal se encoge al enfriarse (por ejemplo, el aluminio se hace un 1.3% más grande).</li>
+<li><strong>Paredes ligeramente inclinadas (ángulo de salida):</strong> Las paredes de la pieza original deben tener una pequeña inclinación (de 1 a 3 grados). Si fueran totalmente rectas, al sacar el modelo arrastraría la arena y echaría a perder el hueco.</li>
+<li><strong>Cero candados:</strong> Aquí hay que tener mucho más cuidado que con el silicón. Como la arena compactada es dura y no se estira, cualquier parte que se atore va a romper el molde al sacar el modelo. Por eso el corte entre las dos mitades del molde se pone justo en la parte más ancha de la pieza.</li>
+<li><strong>Caja de moldeo:</strong> Son dos marcos sin tapa ni fondo que van uno encima del otro (<strong>caja de abajo</strong> y <strong>caja de arriba</strong>). Tienen unos pernos guía que sirven para lo mismo que las medias esferas en el silicón: asegurar que las dos mitades siempre cierren exactamente en el mismo lugar.</li>
+</ul>
+<h3 id="caminos-por-donde-entra-el-metal-sistema-de-llenado">Caminos por donde entra el metal (Sistema de Llenado)</h3>
+<p>Además del hueco con la forma de la pieza, hay que hacerle unos conductos a la arena para que entre el metal y salga el aire:</p>
+<table>
+<thead>
+<tr>
+<th>Parte</th>
+<th>¿Para qué sirve?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bebedero</strong></td>
+<td>Es el tubo vertical por donde se echa el metal líquido. Arriba se abre como un embudo para que sea fácil vaciarlo.</td>
+</tr>
+<tr>
+<td><strong>Canal de Alimentación</strong></td>
+<td>Es el camino horizontal que conecta el bebedero con el hueco de la pieza.</td>
+</tr>
+<tr>
+<td><strong>Mazarota</strong></td>
+<td>Es un depósito extra donde también se junta metal líquido; sirve de reserva para ir rellenando la pieza mientras se enfría y se encoge, evitando que quede hueca por dentro.</td>
+</tr>
+<tr>
+<td><strong>Respiraderos</strong></td>
+<td>Son agujeritos muy delgados por donde escapa el aire y los gases empujados por el metal caliente.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="5-paso-a-paso-para-moldear-y-vaciar-el-metal">5. Paso a Paso para Moldear y Vaciar el Metal</h2>
+<ol>
+<li><strong>Acomodar la caja de abajo:</strong> Ponemos la caja inferior boca abajo sobre una tabla plana y colocamos el modelo en el centro, apoyando su lado plano sobre la tabla. Le echamos un poco de polvo separador (talco o grafito) para que la arena no se le pegue.</li>
+<li><strong>Llenar y aplastar la arena:</strong> Colamos una primera capa de arena fina directo sobre el modelo para que copie bien los detalles. Luego vamos llenando la caja por capas, aplastando cada una con una herramienta (pisón), y al final pasamos una regla al ras para dejar la superficie bien pareja.</li>
+<li><strong>Voltear y poner la caja de arriba:</strong> Damos la vuelta con cuidado a la caja de abajo junto con la tabla para que quede viendo hacia arriba el lado plano del modelo (si el modelo tiene dos mitades, aquí se coloca la otra encima). Ponemos la caja superior guiándonos con los pernos y espolvoreamos más talco para que la arena de arriba no se pegue con la de abajo.</li>
+<li><strong>Hacer los tubos de entrada y reserva:</strong> Ponemos dos palitos o tubos parados: uno donde va a entrar el metal (bebedero) y otro donde quedará la reserva (mazarota). Llenamos y aplastamos la arena de la caja superior igual que la de abajo, emparejamos al ras y sacamos los tubos con cuidado. La boca del bebedero se abre con los dedos en forma de embudo.</li>
+<li><strong>Hacer los respiraderos:</strong> Con un alambre delgado picamos la arena de la caja superior desde arriba hasta llegar muy cerca del modelo (sin tocarlo) para abrir caminitos por donde salga el aire.</li>
+<li><strong>Sacar el modelo:</strong> Levantamos la caja superior derecho hacia arriba. Damos golpecitos muy suaves a los lados del modelo para aflojarlo y lo sacamos con cuidado. Con una espátula pequeña excavamos el canal que une el bebedero con el hueco de la pieza, arreglamos cualquier borde que se haya caído y soplamos los granitos sueltos.</li>
+<li><strong>Cerrar el molde:</strong> Volvemos a poner la caja de arriba en su lugar usando los pernos guía y le ponemos algo pesado encima o la apretamos con prensas. Igual que las ligas en el silicón, esto evita que la fuerza del metal líquido levante la tapa y se salga por en medio.</li>
+<li><strong>Derretir y vaciar el metal:</strong> Se funde el metal en un recipiente especial llamado crisol (el aluminio se derrite a unos 660 °C), se limpia la nata o basura que flota arriba y se vacía por el bebedero de un solo jalón, sin parar, hasta que veamos que el metal sube por la mazarota.</li>
+<li><strong>Dejar enfriar y sacar la pieza:</strong> Esperamos a que el metal se enfríe por completo, rompemos la arena para sacar la pieza y cortamos con segueta y lima los sobrantes del bebedero y la mazarota. La arena usada se junta, se vuelve a humedecer y queda lista para otra ocasión.</li>
+</ol>
+<blockquote>
+<p><strong>⚠️ Seguridad Durante el Vacío del Metal:</strong><br />
+El metal derretido provoca quemaduras muy graves. Es obligatorio usar guantes gruesos de carnaza, careta para proteger la cara, mandil de cuero, zapatos cerrados y ropa de algodón (nunca telas sintéticas porque se derriten y se pegan a la piel). Tanto el crisol como las herramientas que toquen el metal deben estar totalmente secos y precalentados, porque una sola gota de humedad hace que el metal brinque.</p>
+</blockquote>
+<hr />
+<h2 id="fotos_1">Fotos</h2>
+<p><img alt="Foto3" loading="lazy" src="../../imagenes/arena%20%281%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/arena%20%282%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/arena%20%283%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/arena%20%284%29.jpeg" />
+<img alt="Foto3" loading="lazy" src="../../imagenes/arena%20%285%29.jpeg" /></p>
+<hr />
+<h2 id="6-comparacion-entre-ambos-moldes">6. Comparación entre Ambos Moldes</h2>
+<table>
+<thead>
+<tr>
+<th>Aspecto</th>
+<th>Molde de Silicón</th>
+<th>Molde de Arena Verde</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Material de la pieza</strong></td>
+<td>Yeso o resina</td>
+<td>Metal fundido (aluminio, latón, etc.)</td>
+</tr>
+<tr>
+<td><strong>¿Se reutiliza el molde?</strong></td>
+<td>Sí, aguanta muchas copias</td>
+<td>No, se destruye en cada pieza (la arena sí se recicla)</td>
+</tr>
+<tr>
+<td><strong>Partes que se atoran (candados)</strong></td>
+<td>Como es flexible, aguanta pequeños salientes</td>
+<td>No aguanta ninguno porque la arena es rígida y se rompe</td>
+</tr>
+<tr>
+<td><strong>¿Cómo se alinea?</strong></td>
+<td>Con medias esferas que embonan entre sí</td>
+<td>Con pernos guía en los bordes de las cajas</td>
+</tr>
+<tr>
+<td><strong>Temperatura de trabajo</strong></td>
+<td>Temperatura ambiente</td>
+<td>Cientos de grados centígrados</td>
+</tr>
+<tr>
+<td><strong>Acabado de la pieza</strong></td>
+<td>Liso y con mucho detalle</td>
+<td>Áspero o arenoso, necesita lijarse y limpiarse</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="7-conclusiones">7. Conclusiones</h2>
+<ul>
+<li>Usar una <strong>base rígida impresa en resina</strong> junto con <strong>silicón flexible</strong> permite hacer moldes muy exactos para copiar figuras con bastantes detalles sin que se deformen.</li>
+<li>Agregar <strong>guías de encaje (medias esferas)</strong> asegura que las dos mitades del molde cierren siempre en el mismo sitio, evitando que la figura salga movida en la línea de unión.</li>
+<li>Cuando se usa un <strong>catalizador rápido</strong>, medir bien los tiempos y vaciar la mezcla sin demora es clave para que el silicón no se endurezca antes de tiempo ni atrape burbujas de aire.</li>
+<li>El <strong>molde de arena verde</strong> es una forma práctica y económica de hacer piezas de metal, ya que aunque el molde se rompe al final, tanto el modelo original como la arena se aprovechan de nuevo.</li>
+<li>Controlar la <strong>humedad exacta de la arena</strong> y colocar bien los <strong>conductos de entrada, reserva y aire</strong> es lo que define si la pieza de metal sale completa o llena de huecos y burbujas.</li>
+<li>Las mismas reglas básicas de <strong>evitar que la pieza se atore, elegir dónde partir el molde y alinear bien las mitades</strong> aplican tanto en silicón como en arena, pero en arena hay que ser mucho más cuidadosos porque no es flexible.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "content.tooltips", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

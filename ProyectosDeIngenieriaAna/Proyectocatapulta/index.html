@@ -1,0 +1,2014 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Curso de Introducción a la Mecatrónica — IBERO Puebla">
+      
+      
+      
+      
+        <link rel="prev" href="../MoldeyPiezas/">
+      
+      
+        <link rel="next" href="../../Reflexiones/VisionMecatronica/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Proyecto Catapulta - Introducción a la Mecatrónica</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://use.fontawesome.com/releases/v6.5.2/css/all.css">
+    
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#reporte-de-proyecto-final-diseno-fabricacion-y-pruebas-de-catapulta-impresa-en-3d-con-escaneo-3d" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Introducción a la Mecatrónica" class="md-header__button md-logo" aria-label="Introducción a la Mecatrónica" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Introducción a la Mecatrónica
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Proyecto Catapulta
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Introducción a la Mecatrónica" class="md-nav__button md-logo" aria-label="Introducción a la Mecatrónica" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Introducción a la Mecatrónica
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../SobreMi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sobre Mí
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prácticas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Prácticas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica5/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 5
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Practicas/Practica7/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Practica 7
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto de Ingeniería Alejandra
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto de Ingeniería Alejandra
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/Soldaduras/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soldaduras
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/CuboSolidWorks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ensamblaje Solid Works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/SolidWorksDise%C3%B1o/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelado Solid Works
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/CorteLaser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corte Láser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/ProyectoBallena/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Ballena
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/ClaseMaquinas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clase Maquinas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/ProyectoImpresi%C3%B3n3D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Impresion 3D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/MaquinaCNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Máquina CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/Moldes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Moldes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20de%20Ingener%C3%ADa%20Alejandra/Catapulta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Carrito
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Proyecto Carrito
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Propuesta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Prototipo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Chasis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chasis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Codigo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Codigo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Circuito/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Circuito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Resultado/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Presentacion carrito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Proyecto%20carrito/Automatizacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Automatizacion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ProyectosDeIngenieriaAna
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ProyectosDeIngenieriaAna
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Solid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Corte y soldadura
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Ensamblaje/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ensamblaje
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Laser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Laser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../proyectosolid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto pulpo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Proyectoballena/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Ballena
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Medicionyexpla/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Medicion y Uso de maquinas en explanada
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maquinaCNC/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maquina CNC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../MoldeyPiezas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MoldeyPiezas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Catapulta
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proyecto Catapulta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-desempeno-balistico-y-resultados-de-alcance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Desempeño Balístico y Resultados de Alcance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-arquitectura-mecanica-diseno-cad-y-evolucion-catapulta-base-vs-catapulta-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Arquitectura Mecánica, Diseño CAD y Evolución (Catapulta Base vs. Catapulta 2)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Arquitectura Mecánica, Diseño CAD y Evolución (Catapulta Base vs. Catapulta 2)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-diseno-modular-en-solidworks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Diseño Modular en SolidWorks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-subensambles-y-funciones-mecanicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Subensambles y Funciones Mecánicas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-segunda-version-catapulta-2-con-rondana-inferior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Segunda Versión: Catapulta 2 con Rondana Inferior
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-fabricacion-aditiva-en-pla-prusa-core-one-y-prusaslicer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Fabricación Aditiva en PLA (Prusa Core One y PrusaSlicer)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-flujo-complementario-de-escaneo-3d-y-manufactura-de-figuras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Flujo Complementario de Escaneo 3D y Manufactura de Figuras
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Flujo Complementario de Escaneo 3D y Manufactura de Figuras">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#importancia-del-cierre-de-huecos-en-mallas-escaneadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importancia del Cierre de Huecos en Mallas Escaneadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-conclusiones-y-trabajo-futuro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Conclusiones y Trabajo Futuro
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reflexiones
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reflexiones
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Reflexiones/VisionMecatronica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vision Mecatronica Alejandra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#resumen-ejecutivo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resumen Ejecutivo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-desempeno-balistico-y-resultados-de-alcance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Desempeño Balístico y Resultados de Alcance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-arquitectura-mecanica-diseno-cad-y-evolucion-catapulta-base-vs-catapulta-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Arquitectura Mecánica, Diseño CAD y Evolución (Catapulta Base vs. Catapulta 2)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Arquitectura Mecánica, Diseño CAD y Evolución (Catapulta Base vs. Catapulta 2)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-diseno-modular-en-solidworks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1. Diseño Modular en SolidWorks
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-subensambles-y-funciones-mecanicas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2. Subensambles y Funciones Mecánicas
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-segunda-version-catapulta-2-con-rondana-inferior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3. Segunda Versión: Catapulta 2 con Rondana Inferior
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-fabricacion-aditiva-en-pla-prusa-core-one-y-prusaslicer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Fabricación Aditiva en PLA (Prusa Core One y PrusaSlicer)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-flujo-complementario-de-escaneo-3d-y-manufactura-de-figuras" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Flujo Complementario de Escaneo 3D y Manufactura de Figuras
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Flujo Complementario de Escaneo 3D y Manufactura de Figuras">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#importancia-del-cierre-de-huecos-en-mallas-escaneadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Importancia del Cierre de Huecos en Mallas Escaneadas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-conclusiones-y-trabajo-futuro" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Conclusiones y Trabajo Futuro
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="reporte-de-proyecto-final-diseno-fabricacion-y-pruebas-de-catapulta-impresa-en-3d-con-escaneo-3d">Reporte de Proyecto Final: Diseño, Fabricación y Pruebas de Catapulta Impresa en 3D con Escaneo 3D</h1>
+<p><strong>Institución:</strong> Universidad Iberoamericana Puebla (IBERO Puebla)<br />
+<strong>Asignatura:</strong> Proyecto de Ingeniería I<br />
+<strong>Carrera:</strong> Ingeniería Mecatrónica<br />
+<strong>Profesor:</strong> Mtro. Oliver Ochoa<br />
+<strong>Proyecto:</strong> Catapulta en PLA tensada con ligas, evolución con base giratoria/rondana (Catapulta 2) y flujo de escaneo 3D  </p>
+<hr />
+<h2 id="resumen-ejecutivo">Resumen Ejecutivo</h2>
+<p>El presente reporte documenta el desarrollo completo del proyecto final de <strong>Proyecto de Ingeniería I</strong>, centrado en el diseño mecánico modular en <strong>SolidWorks</strong>, la fabricación aditiva en <strong>PLA</strong> y la experimentación balística de una catapulta impulsada por la energía elástica acumulada en <strong>ligas</strong>. Mientras el requisito mínimo de alcance establecido para la prueba era de <strong>12 metros</strong>, las mediciones experimentales con distintos niveles de tensión alcanzaron <strong>18 metros</strong> (menor tensión) y hasta <strong>30 metros</strong> (mayor tensión), documentando además el reforzamiento estructural de la base, el uso de ejes de aluminio y la iteración hacia una segunda versión (<strong>Catapulta 2</strong>) equipada con una <strong>rondana inferior</strong> para mejorar el giro y la precisión de puntería. Asimismo, el documento integra el flujo de trabajo complementario del curso basado en <strong>escaneo 3D</strong> con <strong>Creality Ferret</strong>, edición y cierre de mallas en <strong>PrusaSlicer</strong>, e impresión de figuras en <strong>Prusa MK4</strong>.</p>
+<hr />
+<h2 id="1-desempeno-balistico-y-resultados-de-alcance">1. Desempeño Balístico y Resultados de Alcance</h2>
+<p>El sistema de lanzamiento convierte la energía potencial elástica almacenada en las ligas tensadas en energía cinética del brazo/cucharón y del proyectil al liberarse el seguro de disparo.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Condición / Métrica de Prueba</th>
+<th style="text-align: left;">Valor / Resultado Registrado</th>
+<th style="text-align: left;">Observación Técnica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Alcance mínimo requerido</strong></td>
+<td style="text-align: left;"><strong>12 m</strong></td>
+<td style="text-align: left;">Requisito base de la prueba de desempeño.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alcance con menor tensión</strong></td>
+<td style="text-align: left;"><strong>18 m</strong></td>
+<td style="text-align: left;">Supera el umbral mínimo mediante configuración de tensión moderada en ligas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alcance con mayor tensión (mejor tiro)</strong></td>
+<td style="text-align: left;"><strong>30 m</strong></td>
+<td style="text-align: left;">Mayor acumulación de energía elástica al incrementar la tensión de las ligas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Configuración base del mecanismo</strong></td>
+<td style="text-align: left;">6 piezas modulares en PLA + 4 ligas + refuerzos</td>
+<td style="text-align: left;">Almacenamiento de energía en ligas y liberación controlada mediante seguro y cordón.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Relación tensión–alcance:</strong> Al aumentar la tensión aplicada a las ligas, se incrementa la energía elástica disponible para impulsar el cucharón, lo que se traduce directamente en un mayor alcance horizontal del disparo (de 18 m hasta 30 m).</li>
+</ul>
+<hr />
+<h2 id="2-arquitectura-mecanica-diseno-cad-y-evolucion-catapulta-base-vs-catapulta-2">2. Arquitectura Mecánica, Diseño CAD y Evolución (Catapulta Base vs. Catapulta 2)</h2>
+<h3 id="21-diseno-modular-en-solidworks">2.1. Diseño Modular en SolidWorks</h3>
+<p>La catapulta se modeló en <strong>SolidWorks</strong> como un <strong>ensamble de seis piezas</strong> exportadas de forma independiente a formato <code>.stl</code>. Diseñar la estructura como un ensamble de componentes separados ofrece dos ventajas operativas claras:
+* Permite orientar cada pieza en la posición de impresión más favorable según su geometría y esfuerzos.
+* Facilita el mantenimiento y reemplazo individual de cualquier pieza que sufra desgaste o fractura sin reimprimir toda la estructura.</p>
+<h3 id="22-subensambles-y-funciones-mecanicas">2.2. Subensambles y Funciones Mecánicas</h3>
+<ul>
+<li><strong>Bastidor y base estructural:</strong> Soporta las cargas de reacción generadas al tensar las ligas y al detener el brazo en el disparo.</li>
+<li><strong>Brazo y cucharón:</strong> Aloja el proyectil y gira para transferirlo hacia la trayectoria de lanzamiento.</li>
+<li><strong>Seguro de disparo y cordón:</strong> Retiene el brazo/cucharón en posición cargada y permite liberarlo de forma controlada al accionar el cordón/mecanismo de disparo.</li>
+<li><strong>Ejes de aluminio:</strong> El cucharón y el seguro giran sobre <strong>ejes metálicos de aluminio</strong>, elegidos por ofrecer mayor resistencia mecánica y al corte/desgaste que un perno o eje impreso en plástico.</li>
+<li><strong>Ligas de tensión:</strong> Cuatro ligas (y configuraciones de tensión ajustables) acumulan la energía elástica necesaria para impulsar el disparo, superando los 12 m exigidos y alcanzando hasta 30 m.</li>
+<li><strong>Refuerzo de madera:</strong> Debido a que la parte frontal de la base presentaba tendencia a deformarse bajo la carga de las ligas, se incorporó un <strong>refuerzo de madera</strong> en el frente para frenar esa deformación y estabilizar la estructura.</li>
+</ul>
+<p><img alt="Vista de la catapulta con refuerzo y sistema de tensión" src="../../Imagenesana/catapulta1.png" /></p>
+<p><img alt="Perfil lateral de la catapulta ensamblada" src="../../Imagenesana/Catapultalado.png" /></p>
+<h3 id="23-segunda-version-catapulta-2-con-rondana-inferior">2.3. Segunda Versión: Catapulta 2 con Rondana Inferior</h3>
+<p>Se desarrolló una segunda versión (<strong>Catapulta 2</strong>) incorporando una <strong>rondana en la parte inferior</strong> para permitir el giro del conjunto y mejorar la <strong>precisión</strong> al orientar el disparo. En las fotografías de esta iteración se aprecia la estructura en PLA rojo, el cucharón, el eje metálico del mecanismo, el soporte/herraje inferior y el apoyo giratorio con rondana diseñado para facilitar la rotación y el ajuste fino de puntería.</p>
+<p><img alt="Versión Catapulta 2 con rondana inferior para giro y precisión" src="../../Imagenesana/catapulta2.jpeg" /></p>
+<p><img alt="Vista superior/frontal de la Catapulta 2 y su mecanismo" src="../../Imagenesana/catapulta22.jpeg" /></p>
+<hr />
+<h2 id="3-fabricacion-aditiva-en-pla-prusa-core-one-y-prusaslicer">3. Fabricación Aditiva en PLA (Prusa Core One y PrusaSlicer)</h2>
+<p>Las piezas impresas de la catapulta se fabricaron en <strong>PLA</strong> utilizando la impresora <strong>Prusa Core One</strong> y se prepararon mediante laminado en <strong>PrusaSlicer</strong>.</p>
+<ul>
+<li><strong>Material:</strong> Filamento <strong>PLA</strong> para las piezas estructurales y funcionales impresas.</li>
+<li><strong>Impresora de la catapulta:</strong> <strong>Prusa Core One</strong>.</li>
+<li><strong>Software de laminado:</strong> <strong>PrusaSlicer</strong>.</li>
+<li><strong>Patrón y porcentaje de relleno:</strong> Relleno <strong>giroide al 30%</strong> (<em>30% gyroid infill</em>), seleccionado para resistir los esfuerzos del disparo y la tensión de las ligas de manera equilibrada en múltiples direcciones.</li>
+<li><strong>Refuerzo híbrido:</strong> Combinación de piezas impresas en PLA (relleno giroide al 30%), ejes metálicos de aluminio y refuerzo de madera frontal para controlar la flexión de la base.</li>
+</ul>
+<hr />
+<h2 id="4-flujo-complementario-de-escaneo-3d-y-manufactura-de-figuras">4. Flujo Complementario de Escaneo 3D y Manufactura de Figuras</h2>
+<p>Como parte del proyecto final y el flujo de trabajo de laboratorio del equipo, se ejecutó un proceso de <strong>escaneo 3D</strong> para capturar rostros y generar figuras tridimensionales impresas:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Etapa / Herramienta</th>
+<th style="text-align: left;">Función Principal en el Flujo</th>
+<th style="text-align: left;">Detalle Técnico / Parámetro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Creality Ferret</strong></td>
+<td style="text-align: left;">Escáner 3D para capturar el rostro de cada integrante.</td>
+<td style="text-align: left;">Captura geométrica inicial del rostro a partir del modelo real.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>PrusaSlicer</strong></td>
+<td style="text-align: left;">Cierre de huecos, edición de geometría y laminado.</td>
+<td style="text-align: left;">Reparación de mallas abiertas y preparación para impresión 3D.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Prusa MK4</strong></td>
+<td style="text-align: left;">Impresión de las figuras del equipo.</td>
+<td style="text-align: left;">Figuras impresas con altura máxima de <strong>8 cm</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Prusa Core One</strong></td>
+<td style="text-align: left;">Impresión de las piezas de la catapulta.</td>
+<td style="text-align: left;">Laminado con <strong>PrusaSlicer</strong> y relleno <strong>giroide al 30%</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="importancia-del-cierre-de-huecos-en-mallas-escaneadas">Importancia del Cierre de Huecos en Mallas Escaneadas</h3>
+<p>Un escaneo facial rara vez produce una malla cerrada de forma automática, ya que quedan zonas sin cubrir por el ángulo de captura del escáner (por ejemplo, debajo de la barbilla, detrás de las orejas o en el cabello). Si una malla conserva huecos o aberturas, el software laminador no puede distinguir con certeza qué corresponde al interior sólido y qué al exterior, impidiendo una impresión correcta; por ello es indispensable <strong>cerrar huecos y corregir la geometría</strong> en <strong>PrusaSlicer</strong> antes de laminar e imprimir.</p>
+<hr />
+<h2 id="5-conclusiones-y-trabajo-futuro">5. Conclusiones y Trabajo Futuro</h2>
+<ul>
+<li><strong>Desempeño superior al mínimo:</strong> La catapulta superó ampliamente los <strong>12 m</strong> requeridos, alcanzando <strong>18 m</strong> con menor tensión y <strong>30 m</strong> con mayor tensión en las ligas.</li>
+<li><strong>Modularidad y reparabilidad:</strong> Modelar en <strong>SolidWorks</strong> como un ensamble de <strong>seis piezas</strong> en <code>.stl</code> permitió imprimir cada componente según sus requerimientos y sustituir piezas individuales ante fallas.</li>
+<li><strong>Refuerzo mecánico efectivo:</strong> Combinar <strong>PLA</strong> con <strong>relleno giroide al 30%</strong>, <strong>ejes de aluminio</strong> y un <strong>refuerzo de madera</strong> en la parte frontal controló la deformación de la base bajo tensión.</li>
+<li><strong>Mejora de puntería en Catapulta 2:</strong> La incorporación de la <strong>rondana inferior</strong> aporta capacidad de giro para mejorar la precisión del apuntamiento.</li>
+<li><strong>Limpieza de mallas en escaneo 3D:</strong> Capturar con <strong>Creality Ferret</strong> es solo el inicio; cerrar huecos y validar la geometría en <strong>PrusaSlicer</strong> antes de imprimir en <strong>Prusa MK4</strong> (hasta <strong>8 cm</strong> de alto) es clave para obtener sólidos imprimibles.</li>
+<li><strong>Próximos pasos:</strong> Continuar comparando iteraciones y diseños adicionales de catapultas para evaluar repetibilidad, precisión y alcance bajo distintas configuraciones.
+<a href="../../Imagenesana/Catapulta.zip">zipcatapulta</a>
+<a href="../../Imagenesana/Figuras_equipo.zip">zipballezippersonitas</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "content.tooltips", "navigation.sections"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
