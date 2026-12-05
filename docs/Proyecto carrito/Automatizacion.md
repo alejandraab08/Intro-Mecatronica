@@ -169,9 +169,6 @@ title: "Práctica: Automatización de un carrito robótico"
   <h1>Carro Miranda.</h1>
   <p class="tag">Un carrito que juega fútbol <span class="grad">sin que nadie lo maneje.</span></p>
   <p class="meta">Universidad Iberoamericana Puebla · Miranda's Team</p>
-  <div class="hero-img">
-    <img src="../../imVS/carro_vision/carro_detalle.jpg" alt="El Carro Miranda con su pinza en V al frente y su paleta para patear">
-  </div>
   <div class="stats rv">
     <div><b><span data-to="4.2">4.2</span><small>s</small></b><span>su gol más rápido</span></div>
     <div><b><span data-to="45">45</span></b><span>versiones del programa</span></div>
@@ -214,10 +211,6 @@ title: "Práctica: Automatización de un carrito robótico"
     <div class="tile"><div class="ico">🔋</div><div class="k">La energía</div><h3>2 baterías LiPo</h3><p>Pilas recargables de 3.7 V y 1200 mAh, parecidas a las de un celular. Se cargan con un módulo <b>TP4056</b> (un cargador pequeñito) y se pueden apagar con un interruptor.</p></div>
     <div class="tile"><div class="ico">📷</div><div class="k">Los ojos</div><h3>Cámara y marcador ArUco</h3><p>Un celular en un soporte, arriba de la cancha. En el techo del carrito va un <b>marcador ArUco</b>: un cuadro blanco y negro parecido a un código QR. Con él, la computadora sabe dónde está el carrito y hacia dónde mira. La pelota verde de 8 cm la reconoce por su color.</p></div>
   </div>
-  <div class="gal">
-    <figure><img src="../../imVS/solcar.jpg" alt="Motores, servo y cables soldados" loading="lazy"><figcaption><b>La electrónica</b>Motores, servo y cables ya soldados, antes de meterlos al carrito.</figcaption></figure>
-    <figure><img src="../../imVS/servito.jpg" alt="Servo SG90 en la mano" loading="lazy"><figcaption><b>El servo SG90</b>El motorcito que hace la patada.</figcaption></figure>
-  </div>
 </section>
 
 <!-- ============ 2. MECÁNICA ============ -->
@@ -237,10 +230,6 @@ title: "Práctica: Automatización de un carrito robótico"
     </table>
   </div>
   <p class="note">El carrito completo ocupa 20 × 15 cm en la cancha. Para ahorrar, reutilizamos el ESP32, el driver, los motores, el servo y la base de un proyecto anterior del curso.</p>
-  <div class="gal">
-    <figure><img src="../../imVS/carsld.jpg" alt="Base del carrito en SolidWorks" loading="lazy"><figcaption><b>La base en SolidWorks</b>Primero se dibuja con medidas exactas.</figcaption></figure>
-    <figure><img src="../../imVS/Carfin.jpg" alt="Carrocería impresa y pintada" loading="lazy" style="object-position:40% 78%"><figcaption><b>La carrocería</b>Impresa en 3D y pintada a mano.</figcaption></figure>
-  </div>
   <div class="pills">
     <b style="font-size:.88em">Modelos 3D (STL):</b>
     <a class="pill" href="../../Archi/carro/base.stl" download>Base</a>
@@ -324,8 +313,8 @@ title: "Práctica: Automatización de un carrito robótico"
       <p>Llegó un punto en que el programa era tan largo que ya era muy difícil ajustarlo. Lo reescribimos más simple y con una unidad de medida propia: <b>L</b>, el tamaño del marcador ArUco (unos 5.3 cm). Como todo se mide en L y no en píxeles, el programa funciona igual con cualquier cámara y a cualquier altura.</p>
     </div>
     <div class="tile">
-      <figure><img src="../../imVS/carro_vision/simulador.jpg" alt="Pantalla del simulador con el carrito y la pelota" loading="lazy" style="height:13em"></figure>
-      <h3 style="margin-top:1em">Un simulador</h3>
+      <div class="ico">🖥️</div>
+      <h3>Un simulador</h3>
       <p>Es una copia del carrito y la pelota dentro de la computadora. Ahí probamos y ajustamos la estrategia sin gastar baterías ni desgastar el carrito real.</p>
     </div>
   </div>
@@ -354,9 +343,8 @@ title: "Práctica: Automatización de un carrito robótico"
     </div>
   </div>
   <p class="note">Un balón perdido cuenta cada vez que la pelota se le escapó al carrito.</p>
-  <div class="gal">
-    <figure><video controls muted playsinline preload="metadata" src="../../imagenes/vroom.mp4"></video><figcaption><b>Antes · gol en 16.9 s</b>Versión intermedia (20 de noviembre).</figcaption></figure>
-    <figure><video controls muted playsinline preload="metadata" poster="../../imVS/carro_vision/gol_v45_poster.jpg" src="../../imVS/carro_vision/gol_v45.mp4"></video><figcaption><b>Después · gol en 4.2 s</b>Versión final: rodea la pelota, se alinea, la lleva y anota (27 de noviembre).</figcaption></figure>
+  <div class="gal one">
+    <figure><video controls muted playsinline preload="metadata" src="../../imagenes/vroom.mp4"></video><figcaption><b>Gol en la cancha</b>Prueba con la versión final del programa.</figcaption></figure>
   </div>
 </section>
 
@@ -374,10 +362,6 @@ title: "Práctica: Automatización de un carrito robótico"
     <div class="tile"><div class="ico">🔄</div><h3>La sacaba al rodearla</h3><p>Una de cada cinco veces la tocaba con el costado mientras le daba la vuelta.</p><p class="fix"><b>Solución:</b> ahora la rodea dejando espacio según su ancho real.</p></div>
     <div class="tile"><div class="ico">🟢</div><h3>No veía la pelota</h3><p>La pelota nueva era de un verde más opaco y el programa casi no la encontraba.</p><p class="fix"><b>Solución:</b> el programa aprende el color de la pelota con un clic (a esto se le llama calibrar).</p></div>
     <div class="tile"><div class="ico">📷</div><h3>Se perdía la cámara</h3><p>Windows le cambiaba el número a la cámara y el programa se quedaba sin imagen.</p><p class="fix"><b>Solución:</b> prueba todas las cámaras y usa la que de verdad manda imagen.</p></div>
-  </div>
-  <div class="gal">
-    <figure><video controls muted playsinline preload="metadata" poster="../../imVS/carro_vision/depuracion_autogol_poster.jpg" src="../../imVS/carro_vision/depuracion_autogol.mp4"></video><figcaption><b>Buscando el autogol</b>El programa y sus mensajes, lado a lado.</figcaption></figure>
-    <figure><video controls muted playsinline preload="metadata" poster="../../imVS/carro_vision/tripie_atasco_poster.jpg" src="../../imVS/carro_vision/tripie_atasco.mp4"></video><figcaption><b>El tripié como obstáculo</b>Las líneas rojas son las "paredes" que aprende al atorarse.</figcaption></figure>
   </div>
 </section>
 
@@ -431,9 +415,6 @@ title: "Práctica: Automatización de un carrito robótico"
     <div class="tile pers"><div class="av">AA</div><h3>Alejandra Aguirre Beirana</h3><em>Diseño mecánico</em><p>Chasis en SolidWorks, pinza en V, montaje de motores y servo, y medidas del carrito.</p></div>
     <div class="tile pers"><div class="av">PG</div><h3>Paola Ana Gómez Jaramillo</h3><em>Pruebas y cancha</em><p>Armado de la cancha y las porterías, soporte de la cámara, iluminación y grabación de pruebas.</p></div>
     <div class="tile pers"><div class="av">BM</div><h3>Belem Mixcoatl Palestino</h3><em>Electrónica y documentación</em><p>Soldadura y cableado, alimentación con baterías LiPo, interruptor y bitácora.</p></div>
-  </div>
-  <div class="gal">
-    <figure><img src="../../imVS/carro_vision/carro_equipo.jpg" alt="Los carritos de Miranda's Team con sus banderines" loading="lazy" style="height:24em;object-position:50% 40%"><figcaption><b>Listos para el torneo</b>Los carritos de Miranda's Team con sus banderines.</figcaption></figure>
   </div>
 </section>
 
