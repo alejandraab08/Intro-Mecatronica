@@ -237,11 +237,9 @@ title: "Práctica: Automatización de un carrito robótico"
     </table>
   </div>
   <p class="note">El carrito completo ocupa 20 × 15 cm en la cancha. Para ahorrar, reutilizamos el ESP32, el driver, los motores, el servo y la base de un proyecto anterior del curso.</p>
-  <div class="gal four">
+  <div class="gal">
     <figure><img src="../../imVS/carsld.jpg" alt="Base del carrito en SolidWorks" loading="lazy"><figcaption><b>La base en SolidWorks</b>Primero se dibuja con medidas exactas.</figcaption></figure>
-    <figure><img src="../../imVS/carhoyo.jpg" alt="Base recién impresa en PLA azul" loading="lazy"><figcaption><b>La base impresa</b>Recién salida de la impresora.</figcaption></figure>
     <figure><img src="../../imVS/Carfin.jpg" alt="Carrocería impresa y pintada" loading="lazy" style="object-position:40% 78%"><figcaption><b>La carrocería</b>Impresa en 3D y pintada a mano.</figcaption></figure>
-    <figure><img src="../../imVS/llanm.jpg" alt="Midiendo la llanta con vernier" loading="lazy"><figcaption><b>Medir antes de todo</b>La llanta, medida con un vernier.</figcaption></figure>
   </div>
   <div class="pills">
     <b style="font-size:.88em">Modelos 3D (STL):</b>
@@ -357,7 +355,7 @@ title: "Práctica: Automatización de un carrito robótico"
   </div>
   <p class="note">Un balón perdido cuenta cada vez que la pelota se le escapó al carrito.</p>
   <div class="gal">
-    <figure><video controls muted playsinline preload="metadata" poster="../../imVS/carro_vision/n3_primer_gol_poster.jpg" src="../../imVS/carro_vision/n3_primer_gol.mp4"></video><figcaption><b>Antes · gol en 16.9 s</b>Versión intermedia (20 de noviembre).</figcaption></figure>
+    <figure><video controls muted playsinline preload="metadata" src="../../imagenes/vroom.mp4"></video><figcaption><b>Antes · gol en 16.9 s</b>Versión intermedia (20 de noviembre).</figcaption></figure>
     <figure><video controls muted playsinline preload="metadata" poster="../../imVS/carro_vision/gol_v45_poster.jpg" src="../../imVS/carro_vision/gol_v45.mp4"></video><figcaption><b>Después · gol en 4.2 s</b>Versión final: rodea la pelota, se alinea, la lleva y anota (27 de noviembre).</figcaption></figure>
   </div>
 </section>
